@@ -31,11 +31,17 @@ name = 'Daniel'
 country = 'Mexico'
 family = {'Mother': 'Gabina', 'Brother': 'Julian'}
 
-print(type(10))
-print(type(9.8))
-print(type(3.14))
-print(type(4 - 4j))
-print(type(['Asabeneh', 'Python', 'Finland']))
-print(type(name))
-print(type(family))
-print(type(country))
+print(type(10)) # integer
+print(type(9.8)) # float
+print(type(3.14)) # float
+print(type(4 - 4j)) # complex
+
+print(type(['Asabeneh', 'Python', 'Finland'])) # list
+print(type((1, 2, 3, 4))) # tuple
+print(type(family)) # dictionary
+print(type({40, 300, 200, 10})) # set
+
+print(type(True)) # boolean
+
+print(type(name)) # string
+print(type(country)) # string
