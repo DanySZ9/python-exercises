@@ -99,3 +99,70 @@ print(full_stack)
 # LEVEL 2
 # 1. The following is a list of 10 students ages:
 ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
+
+# Sort the list and find the min and max age
+ages.sort()
+
+print(ages)
+print(min(ages))
+print(max(ages))
+
+# Add the min age and the max age again to the list
+ages.append(min(ages))
+ages.append(max(ages))
+print(ages)
+
+# Find the median age (one middle item or two middle items divided by two)
+length = len(ages)
+middle = length // 2
+
+if length % 2 == 0:
+    median = (ages[middle - 1] + ages[middle]) / 2
+else:
+    median = ages[middle]
+
+print(f"La mediana de la lista es {median}")
+
+# Find the average age (sum of all items divided by their number )
+average = int(sum(ages) / len(ages))
+print(f"El promedio de edad es de {average} años.")
+
+# Find the range of the ages (max minus min)
+range_ages = max(ages) - min(ages)
+print(f'El rango de las edades es de {range_ages}')
+
+# Compare the value of (min - average) and (max - average), use abs() method
+print(f"Comparacion min - average: {abs(min(ages) - average)}")
+print(f"Comparacion max - average: {abs(max(ages) - average)}")
+
+
+# 1. Find the middle country(ies) in the next list
+from data import countries
+
+middle = len(countries) // 2
+if len(countries) % 2 == 0:
+    print(countries[middle-1:middle+1])
+else:
+    print(countries[middle:middle+1])
+
+# 2. Divide the countries list into two equal lists if it is even if not one more country for the first half.
+mid = len(countries)//2
+if len(countries) % 2 == 0:
+    f_part = countries[:mid]
+    s_part = countries[mid:]
+else:
+    f_part = countries[:mid+1]
+    s_part = countries[mid+1:]
+print('=========================')
+print(f_part)
+print('=========================')
+print(s_part)
+print('=========================')
+
+# 3. ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']. Unpack the first three countries and the rest as scandic countries.
+countries = ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']
+ch, rs, usa, *rest = countries
+print(ch)
+print(rs)
+print(usa)
+print(rest)
